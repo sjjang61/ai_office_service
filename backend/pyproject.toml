@@ -1,0 +1,32 @@
+[project]
+name = "cloudoffice-backend"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.111",
+    "uvicorn[standard]>=0.30",
+    "sqlalchemy[asyncio]>=2.0",
+    "aiomysql>=0.2",
+    "pydantic[email]>=2.7",
+    "pydantic-settings>=2.3",
+    "python-jose[cryptography]>=3.3",
+    "passlib[bcrypt]>=1.7",
+    "bcrypt>=3.2,<4.0",
+    "python-multipart>=0.0.9",
+    "redis[hiredis]>=5.0",
+    "aioboto3>=13.0",              # MinIO / S3 호환
+    "websockets>=12.0",
+    "ypy-websocket>=0.12",         # Yjs Python WebSocket 서버
+    "y-py>=0.6",                   # Yjs Python 바인딩
+    "python-docx>=1.1",            # .docx 읽기/쓰기
+    "openpyxl>=3.1",               # .xlsx 읽기/쓰기
+    "python-pptx>=0.6",            # .pptx 읽기/쓰기
+    "celery[redis]>=5.4",          # 비동기 작업 (썸네일 생성, 변환)
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

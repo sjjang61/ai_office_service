@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+
+# UV
+.venv/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# claude
+.claude
+
+# db files
+*.db
+
+
+# node_modules
+node_modules/
+
+# tmp path
+tmp/
+skills_workspace
+
+# Logs (컨테이너 로그 파일)
+logs/
+
+# pnpm
+pnpm-lock.yaml
+.pnpm-store/
+dist/
+.vite/
+
+# mypy / ruff
+.mypy_cache/
+.ruff_cache/
+
+# uv lock (재현 가능한 빌드를 위해 보통 커밋하지만 프로젝트 정책에 따름)
+# uv.lock
